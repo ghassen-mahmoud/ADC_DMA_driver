@@ -1,0 +1,15 @@
+# Build
+Debug/
+Release/
+
+# STM32CubeIDE / Eclipse
+.settings/
+.metadata/
+*.launch
+*.log
+STM32CubeIDE/
+
+# OS
+Thumbs.db
+.DS_Store
+
